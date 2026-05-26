@@ -1,0 +1,6 @@
+{
+  "name": "DOGA Construction",
+  "description": "Premium multi-step roof cost estimator and savings report builder for high-end residential and commercial roofing in Florida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

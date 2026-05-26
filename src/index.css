@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --font-display: 'Montserrat', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+  
+  --color-background: #131315;
+  --color-on-background: #e4e2e4;
+  --color-primary: #bac7e3;
+  --color-on-primary: #243147;
+  --color-primary-container: #19263c;
+  --color-on-primary-container: #808da8;
+  --color-secondary: #ffd393;
+  --color-on-secondary: #432c00;
+  --color-secondary-container: #fdaf00;
+  --color-on-secondary-container: #694600;
+  --color-surface: #131315;
+  --color-surface-container: #1f1f21;
+  --color-surface-container-low: #1b1b1d;
+  --color-surface-container-high: #2a2a2c;
+  --color-surface-container-highest: #343536;
+  --color-surface-container-lowest: #0e0e10;
+  --color-on-surface: #e4e2e4;
+  --color-on-surface-variant: #c5c6cd;
+  --color-outline-variant: #44474d;
+  --color-secondary-fixed-dim: #ffba43;
+  --color-secondary-fixed: #ffddaf;
+}
+
+@layer utilities {
+  .tech-grid {
+    background-size: 32px 32px;
+    background-image: linear-gradient(to right, rgba(241, 241, 241, 0.03) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(241, 241, 241, 0.03) 1px, transparent 1px);
+  }
+  .industrial-check-bg {
+    background: radial-gradient(circle at center, rgba(253, 175, 0, 0.04) 0%, transparent 70%);
+  }
+}
+
